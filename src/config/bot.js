@@ -161,11 +161,11 @@ export const botConfig = {
   economy: {
     currency: {
       // Currency display name.
-      name: "coins",
+      name: "moneda",
       // Plural display name.
-      namePlural: "coins",
+      namePlural: "monedas",
       // Currency symbol shown in balances.
-      symbol: "$",
+      symbol: "💰",
     },
 
     // Starting balance for new users.
