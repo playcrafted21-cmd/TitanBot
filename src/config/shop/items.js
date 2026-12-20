@@ -39,7 +39,7 @@ cooldown: 86400000,
     },
     {
         id: 'premium_role',
-        name: 'Premium Server Role',
+        name: '💎 Rol VIP',
         price: 15000,
         description: 'A special role granting a fancy color and a 10% daily bonus.',
         type: 'role',
